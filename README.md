@@ -1,1 +1,1 @@
-# Hackathon-Whatsapp-to-jira
+# Whatsapp-to-jira task assigning
